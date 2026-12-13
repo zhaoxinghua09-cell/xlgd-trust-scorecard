@@ -28,9 +28,19 @@
    "sha256": "893997016560114a0dc5e57dfe684c72abd77457683fd2b8c5dd58db107fec43"
   },
   {
+   "file": "REMEDIATION-20261213.md",
+   "bytes": 4275,
+   "sha256": "25b845c749d01e297843a4dd6a894b024e9ed2719e7564fa416c64edecd6b6f7"
+  },
+  {
    "file": "SURPASS-PLAN.md",
    "bytes": 1800,
    "sha256": "ff0ac5b6643115776518a97a48ba5d7e29d0d430a339d4d861be3592a1130425"
+  },
+  {
+   "file": "remediation-facts-20261213.json",
+   "bytes": 9138,
+   "sha256": "85719d8f42207e30ae90bdeae7b7ad460a3afa68a1767388d612a93d9e3ef68f"
   },
   {
    "file": "scorecard.html",

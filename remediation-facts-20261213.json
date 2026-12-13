@@ -1,0 +1,364 @@
+{
+ "generated": "2026-12-13T12:09:17+08:00",
+ "repos": {
+  "UIBC/uibc-core": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-13T04:02:54Z",
+   "private": false,
+   "html": "https://github.com/UIBC/uibc-core",
+   "head_sha": "27d48db4c0b5fb69c35416c1dd7c642a12dd96ea",
+   "head_date": "2026-12-13T04:02:50Z"
+  },
+  "UIBC/uibc-bench": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-11T13:02:23Z",
+   "private": false,
+   "html": "https://github.com/UIBC/uibc-bench",
+   "head_sha": "cb002149429becc2c464bf73c05997e2ba70aa00",
+   "head_date": "2026-12-11T13:02:22Z"
+  },
+  "LGD-Eval/LGD-Eval": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "Apache-2.0",
+   "archived": false,
+   "pushed_at": "2026-12-12T13:01:53Z",
+   "private": false,
+   "html": "https://github.com/LGD-Eval/LGD-Eval",
+   "head_sha": "e0fb63daf5c9eef1209600abdc68f08af212d7e3",
+   "head_date": "2026-12-10T23:56:45Z"
+  },
+  "LGD-Eval/lgd-gate": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-12T13:07:10Z",
+   "private": false,
+   "html": "https://github.com/LGD-Eval/lgd-gate",
+   "head_sha": "67284984a10dd383981f2da157249d30b69b76cd",
+   "head_date": "2026-12-12T09:47:35Z"
+  },
+  "SynomosAI/open-review-bench": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "MIT",
+   "archived": false,
+   "pushed_at": "2026-12-13T04:06:57Z",
+   "private": false,
+   "html": "https://github.com/SynomosAI/open-review-bench",
+   "head_sha": "e351875859292ceb3a418606a78f4b119da4027e",
+   "head_date": "2026-12-13T04:06:51Z"
+  },
+  "fg-tida-wg0/use-cases": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": null,
+   "archived": false,
+   "pushed_at": "2026-11-19T12:43:41Z",
+   "private": false,
+   "html": "https://github.com/fg-tida-wg0/use-cases",
+   "head_sha": "0ad8a306051185798e8b51a9c363667a04d7f400",
+   "head_date": "2026-11-19T12:39:49Z"
+  },
+  "w3c-cg/agent-identity": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "NOASSERTION",
+   "archived": false,
+   "pushed_at": "2026-12-11T04:33:48Z",
+   "private": false,
+   "html": "https://github.com/w3c-cg/agent-identity",
+   "head_sha": "cc7bf8d02b90b997233375fd4df7fcb4761933e8",
+   "head_date": "2026-12-11T04:33:48Z"
+  },
+  "stevenzhao07/medxpert-skills": {
+   "sha": [
+    "main",
+    null
+   ],
+   "license": "MIT",
+   "archived": true,
+   "pushed_at": "2026-11-22T13:20:03Z",
+   "private": false,
+   "html": "https://github.com/stevenzhao07/medxpert-skills",
+   "head_sha": "e0f7b79843afdfd62b5ee5e699d8ebebbc4b6c7a",
+   "head_date": "2026-11-22T13:20:03Z"
+  }
+ },
+ "prs": {
+  "UIBC/uibc-core#937": {
+   "state": "closed",
+   "title": "Make normalization an explicit step, and price the legacy conversion",
+   "mergeable_state": "unknown",
+   "created": "2026-12-13T03:13:19Z",
+   "updated": "2026-12-13T03:26:55Z",
+   "head": "plc-normalize-and-legacy-convert",
+   "changed_files": 15,
+   "commits": 1,
+   "user": "zhaoxinghua09-cell",
+   "reviews": 0,
+   "comments": 0
+  },
+  "UIBC/uibc-core#933": {
+   "state": "open",
+   "title": "reseal: the order is a command that proves it converges",
+   "mergeable_state": "unknown",
+   "created": "2026-12-13T01:59:45Z",
+   "updated": "2026-12-13T03:12:37Z",
+   "head": "round65-reseal",
+   "changed_files": 27,
+   "commits": 17,
+   "user": "zhaoxinghua09-cell",
+   "reviews": 0,
+   "comments": 0
+  },
+  "fg-tida-wg0/use-cases#23": {
+   "state": "open",
+   "title": "Add verifier-side challenge reference (silent-failure-catalog): executable SF-005/006/011 with pinned manifest",
+   "mergeable_state": "clean",
+   "created": "2026-09-30T00:15:30Z",
+   "updated": "2026-11-18T01:35:02Z",
+   "head": "verifier-side-challenge-reference",
+   "changed_files": 2,
+   "commits": 14,
+   "user": "zhaoxinghua09-cell",
+   "reviews": 0,
+   "comments": 2
+  },
+  "w3c-cg/agent-identity#6": {
+   "state": "open",
+   "title": "Landscape: add UIBC Core entry",
+   "mergeable_state": "clean",
+   "created": "2026-11-24T01:26:20Z",
+   "updated": "2026-11-24T01:26:20Z",
+   "head": "landscape/uibc-core",
+   "changed_files": 1,
+   "commits": 1,
+   "user": "zhaoxinghua09-cell",
+   "reviews": 0,
+   "comments": 0
+  }
+ },
+ "ledgers": {
+  "records/all.jsonl": {
+   "lines": 7,
+   "sha256": "c10beac33ff7ad2d5212e3343ba12028ac6d6112198b382072aa5f3352498acc",
+   "bytes": 5247,
+   "first": "{\"actor\": \"same operator\", \"actor_kind\": \"operator\", \"at\": \"2026-12-01T12:26:07+08:00\", \"digest\": \"sha256:3a0f0a015c25b747b86915fac2b44900f9867badfd6542a379c07b"
+  },
+  "interop/filed.jsonl": {
+   "http": 200
+  },
+  "outward/outside-runs.jsonl": {
+   "http": 200
+  }
+ },
+ "actions": {
+  "UIBC/uibc-core": [
+   {
+    "name": "LGD CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "27d48db4c0b5",
+    "created": "2026-12-13T04:02:55Z"
+   },
+   {
+    "name": "security-baseline",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "27d48db4c0b5",
+    "created": "2026-12-13T04:02:55Z"
+   },
+   {
+    "name": "Vector package",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "27d48db4c0b5",
+    "created": "2026-12-13T04:02:55Z"
+   }
+  ],
+  "UIBC/uibc-bench": [
+   {
+    "name": "bench",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "cb002149429b",
+    "created": "2026-12-11T13:02:25Z"
+   },
+   {
+    "name": "bench",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "fix/exit3-contract",
+    "sha": "44332ffd728e",
+    "created": "2026-12-11T11:45:12Z"
+   },
+   {
+    "name": "bench",
+    "status": "completed",
+    "conclusion": "failure",
+    "branch": "fix/exit3-contract",
+    "sha": "c99eff873f2a",
+    "created": "2026-12-11T11:38:59Z"
+   }
+  ],
+  "LGD-Eval/LGD-Eval": [
+   {
+    "name": "AI Daily Triage",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "e0fb63daf5c9",
+    "created": "2026-12-12T15:15:35Z"
+   },
+   {
+    "name": "LGD CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "dependabot/github_actions/LGD-AI/lgd-ci/dot-github/workflows/lgd-reusable-ci.yml-a4ec72a95b8889f2270829a2923831bfe8286994",
+    "sha": "6a48a940fa5b",
+    "created": "2026-12-12T13:01:59Z"
+   },
+   {
+    "name": "scanner-gate",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "e0fb63daf5c9",
+    "created": "2026-12-12T09:48:51Z"
+   }
+  ],
+  "LGD-Eval/lgd-gate": [
+   {
+    "name": "LGD CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "dependabot/github_actions/LGD-AI/lgd-ci/dot-github/workflows/lgd-reusable-ci.yml-a4ec72a95b8889f2270829a2923831bfe8286994",
+    "sha": "7f3b61a88421",
+    "created": "2026-12-12T13:07:17Z"
+   },
+   {
+    "name": "LGD CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "67284984a10d",
+    "created": "2026-12-12T09:47:39Z"
+   },
+   {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "67284984a10d",
+    "created": "2026-12-12T09:47:38Z"
+   }
+  ],
+  "SynomosAI/open-review-bench": [
+   {
+    "name": "selftest",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "e35187585929",
+    "created": "2026-12-13T04:06:59Z"
+   },
+   {
+    "name": "selftest",
+    "status": "completed",
+    "conclusion": "failure",
+    "branch": "main",
+    "sha": "09d66d5dfcb2",
+    "created": "2026-12-13T04:02:00Z"
+   },
+   {
+    "name": "selftest",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "95682c0a3643",
+    "created": "2026-12-13T03:53:22Z"
+   }
+  ],
+  "fg-tida-wg0/use-cases": [
+   {
+    "name": "Update use-case register dashboard",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "0ad8a3060511",
+    "created": "2026-12-12T21:36:47Z"
+   },
+   {
+    "name": "Update use-case register dashboard",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "0ad8a3060511",
+    "created": "2026-12-11T22:54:34Z"
+   },
+   {
+    "name": "Update use-case register dashboard",
+    "status": "completed",
+    "conclusion": "failure",
+    "branch": "main",
+    "sha": "0ad8a3060511",
+    "created": "2026-12-10T21:58:47Z"
+   }
+  ],
+  "w3c-cg/agent-identity": {
+   "http": 200
+  },
+  "stevenzhao07/medxpert-skills": [
+   {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "e0f7b79843af",
+    "created": "2026-11-22T13:20:06Z"
+   },
+   {
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "sha": "e0f7b79843af",
+    "created": "2026-11-22T13:20:06Z"
+   },
+   {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "chore/well-known-ai-json",
+    "sha": "04a375aeadaa",
+    "created": "2026-11-22T13:18:21Z"
+   }
+  ]
+ }
+}
