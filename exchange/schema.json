@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zhaoxinghua09-cell/xlgd-trust-scorecard/exchange/schema.json",
+  "title": "xlgd-exchange/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["subject", "identity", "artifact_digest", "test_run", "rule_version", "evidence_level", "verdict", "authorization", "provenance"],
+  "properties": {
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "id"],
+      "properties": {
+        "kind": {"enum": ["agent", "skill", "mcp", "model"]},
+        "id": {"type": "string", "minLength": 1},
+        "version": {"type": ["string", "null"]},
+        "commit": {"type": ["string", "null"]}
+      }
+    },
+    "identity": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scheme", "id"],
+          "properties": {
+            "scheme": {"type": "string", "minLength": 1},
+            "id": {"type": "string", "minLength": 1},
+            "issuer": {"type": ["string", "null"]},
+            "verified_at": {"type": ["string", "null"]}
+          }
+        }
+      ]
+    },
+    "identity_absent": {"type": "boolean"},
+    "artifact_digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alg", "value"],
+      "properties": {
+        "alg": {"const": "sha256"},
+        "value": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "test_run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "command", "env", "started_at", "ended_at", "exit_code", "log_sha256"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1},
+        "command": {"type": "string", "minLength": 1},
+        "env": {"type": "string", "minLength": 1},
+        "started_at": {"type": "string", "minLength": 1},
+        "ended_at": {"type": "string", "minLength": 1},
+        "exit_code": {"type": "integer"},
+        "log_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "rule_version": {"type": "string", "minLength": 1},
+    "evidence_level": {"enum": ["E0", "E1", "E2", "E3", "E4"]},
+    "verdict": {"enum": ["PASS", "FAIL", "BLOCKED", "INCONCLUSIVE", "NOT_RUN", "UNKNOWN"]},
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": {"enum": ["Granted", "Denied", "Unknown"]},
+        "by": {"type": ["string", "null"]},
+        "basis": {"type": ["string", "null"]},
+        "expires_at": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"state": {"const": "Granted"}}},
+          "then": {
+            "required": ["by", "basis", "expires_at"],
+            "properties": {
+              "by": {"type": "string", "minLength": 1},
+              "basis": {"type": "string", "minLength": 1},
+              "expires_at": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["producer"],
+      "properties": {
+        "producer": {"type": "string", "minLength": 1},
+        "tools": {"type": "array", "items": {"type": "string"}},
+        "inputs": {"type": "array", "items": {"type": "string"}},
+        "receipt": {"type": ["string", "null"]}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"identity": {"type": "null"}}},
+      "then": {"required": ["identity_absent"], "properties": {"identity_absent": {"const": true}}}
+    },
+    {
+      "if": {"properties": {"verdict": {"enum": ["UNKNOWN", "INCONCLUSIVE"]}}},
+      "then": {"properties": {"authorization": {"properties": {"state": {"not": {"const": "Granted"}}}}}}
+    },
+    {
+      "if": {"properties": {"verdict": {"const": "PASS"}}},
+      "then": {"properties": {"test_run": {"properties": {"exit_code": {"const": 0}}}}}
+    },
+    {
+      "if": {"properties": {"verdict": {"const": "FAIL"}}},
+      "then": {"properties": {"test_run": {"properties": {"exit_code": {"not": {"const": 0}}}}}}
+    }
+  ]
+}

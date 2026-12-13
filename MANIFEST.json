@@ -179,8 +179,8 @@
   },
   {
    "file": "exchange/README.md",
-   "bytes": 2023,
-   "sha256": "e7fc37fa33446570451527a60f7c31a2bfb309d34a8cd46ee0aa4bf7a8e8581b"
+   "bytes": 2465,
+   "sha256": "b7af7021fc8eb0e6e9b5dccfb489f8c2b52457cabe52f65d880141b026b6ebc8"
   },
   {
    "file": "exchange/example-record.json",
@@ -196,6 +196,11 @@
    "file": "exchange/sample.json",
    "bytes": 885,
    "sha256": "9f5b46dc6093ff3c1b8e8a6d01cd631c574c70eae49dad052dfd93662b0a6b49"
+  },
+  {
+   "file": "exchange/schema.json",
+   "bytes": 4223,
+   "sha256": "c7a5323a954e18dfa4412894bd9c87c641ddfee525d7d05cd24cb655a1db65b5"
   },
   {
    "file": "exchange/validate_exchange.py",

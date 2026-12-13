@@ -43,3 +43,16 @@ python exchange/from_run.py --subject-kind skill --subject-id seed-bench \
 
 已用真实 bench 输出跑通：`exchange/example-record.json`（日志 `demo-run.log`，工件 `bench/runner.py` 的 sha256）。
 注意：`authorization` 默认写 `Unknown`——评测不产生授权；只有显式给 `--granted-by/--granted-basis/--granted-expiry` 才会写 `Granted`，且校验器会强制三者齐全。
+
+## 正式 Schema（不用我们的代码也能校验）
+
+`exchange/schema.json`（JSON Schema draft 2020-12）。已验证：
+
+- `example-record.json` 通过 schema；
+- 负控 3 条均被 schema 拒绝：`UNKNOWN→Granted`、`PASS` 但 exit≠0、非 64 位 hex 的 `artifact_digest`。
+
+```python
+import json, jsonschema
+jsonschema.validate(json.load(open("example-record.json")),
+                    json.load(open("schema.json")))
+```
