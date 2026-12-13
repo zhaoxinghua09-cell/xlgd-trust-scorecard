@@ -178,6 +178,26 @@
    "sha256": "4f348080263205f5f4d0be08395ceb845c80c4ddc00069afd3b254099cff3e42"
   },
   {
+   "file": "remediation/R-006-EXCHANGE-OBJECT.md",
+   "bytes": 2552,
+   "sha256": "36a671462ff420e600849b7735eefdf739a28dd813025973008e91c2f939fcb7"
+  },
+  {
+   "file": "remediation/R-011-PILOT-ONEPAGER.md",
+   "bytes": 1652,
+   "sha256": "ee4e90f2d426c7988404020bbb60a274c1d449fe0927c995f84bc9390b8db383"
+  },
+  {
+   "file": "remediation/R-012-KEYWORDS.md",
+   "bytes": 1546,
+   "sha256": "2beabdb33b4faf2b2df13388d6c89619beca8d394f5058d78b1199993e672f10"
+  },
+  {
+   "file": "remediation/R-015-MEDXPERT-MIGRATION.md",
+   "bytes": 1527,
+   "sha256": "e4b6c78dd2d100a829be9feb5f4cc3865518b5725ced55d22cfe86e836f0e8d6"
+  },
+  {
    "file": "rulesets/baseline-protection.json",
    "bytes": 271,
    "sha256": "4885852b81191f858d125820ad83bee8ab34e5584ee7f69abf52c4cd3f76465e"
