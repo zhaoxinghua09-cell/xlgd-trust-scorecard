@@ -173,6 +173,21 @@
    "sha256": "9c3d8571a77e571ed6e1516a06839076933a8e399292820a4772c1b4d091a7b3"
   },
   {
+   "file": "exchange/README.md",
+   "bytes": 1294,
+   "sha256": "3eaa5cda20ebc671548e9b011507c8b859c7d24e18942d03132b2160f690f5eb"
+  },
+  {
+   "file": "exchange/sample.json",
+   "bytes": 885,
+   "sha256": "9f5b46dc6093ff3c1b8e8a6d01cd631c574c70eae49dad052dfd93662b0a6b49"
+  },
+  {
+   "file": "exchange/validate_exchange.py",
+   "bytes": 6790,
+   "sha256": "f83c5cf3094df06bad783fdaabadb5bf260bb78cbb69713338cae8d8962636b8"
+  },
+  {
    "file": "outreach/INVITE-01-REPRO.md",
    "bytes": 863,
    "sha256": "4f348080263205f5f4d0be08395ceb845c80c4ddc00069afd3b254099cff3e42"

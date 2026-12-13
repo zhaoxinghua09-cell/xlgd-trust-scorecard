@@ -1,0 +1,20 @@
+{
+  "subject": {"kind": "skill", "id": "udi-format-validator", "version": "1.2.0", "commit": null},
+  "identity": null,
+  "identity_absent": true,
+  "artifact_digest": {"alg": "sha256", "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+  "test_run": {
+    "run_id": "RUN-20261213-01",
+    "command": "python bench/runner.py",
+    "env": "Windows-11 / CPython 3.13.15",
+    "started_at": "2026-12-13T05:00:00Z",
+    "ended_at": "2026-12-13T05:01:00Z",
+    "exit_code": 0,
+    "log_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "rule_version": "bench@0.0",
+  "evidence_level": "E2",
+  "verdict": "PASS",
+  "authorization": {"state": "Unknown", "by": null, "basis": "not requested", "expires_at": null},
+  "provenance": {"producer": "dsh", "tools": ["bench/runner.py"], "inputs": ["bench/cases/*.json"], "receipt": null}
+}
