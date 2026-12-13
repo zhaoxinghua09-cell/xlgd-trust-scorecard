@@ -1,0 +1,37 @@
+{
+ "name": "xlgd-trust-scorecard",
+ "generated": "2026-12-13",
+ "files": [
+  {
+   "file": "AACP-TRACE-MAPPING.md",
+   "bytes": 2340,
+   "sha256": "995cf90b03e76d0cab01748152b6259c6783d71638aad7358f2c18e2b9bcaae0"
+  },
+  {
+   "file": "COMPETITOR-UPDATE.md",
+   "bytes": 7149,
+   "sha256": "d6056d45ecf43a07b186379f850844443c083bdd06a72b58df4ab7ab9f590b61"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1350,
+   "sha256": "127d16fe71498adfc45f46c57cc9a0e41d74ca5d02a8edf9683704eef5bebd80"
+  },
+  {
+   "file": "SURPASS-PLAN.md",
+   "bytes": 1695,
+   "sha256": "c8bbbe3ec7ac9604d67596d0a6dc8db167d5e52adc2fdc8ae4ec7529475aa5e1"
+  },
+  {
+   "file": "scorecard.html",
+   "bytes": 2083,
+   "sha256": "61cddd1c01b26a7422e3b0a413bc48d7bb8936c09182d64d7df18e1738eb815f"
+  },
+  {
+   "file": "scorecard.md",
+   "bytes": 1094,
+   "sha256": "0c65be6bca165ffdbfbaeed345693056cda4f0f308cc3c085e7252b6b1def317"
+  }
+ ],
+ "note": "claims discipline: E3=0, no adoption claimed; regenerate after changes"
+}
