@@ -1,0 +1,115 @@
+{
+ "UIBC/uibc-core": {
+  "requirements": null,
+  "package_json": null,
+  "lockfiles": [],
+  "workflows": [
+   "actions.lock",
+   "build-provenance.yml",
+   "case-record-schema.yml",
+   "ci.yml",
+   "codeql-sast.yml",
+   "dco.yml",
+   "differential-nightly.yml",
+   "docker-verify.yml",
+   "draft-xml.yml",
+   "lgd-ci.yml",
+   "manifest-verify-demo.yml",
+   "one-click.yml",
+   "publish-mcp.yml",
+   "publish-pypi.yml",
+   "release-integrity.yml",
+   "release-lab-bundle.yml",
+   "scorecard.yml",
+   "security-baseline.yml",
+   "trusted-verify.yml",
+   "upstream-corpus-watch.yml",
+   "vector-package.yml",
+   "version-gate.yml"
+  ],
+  "pyproject.toml": {
+   "entries": 51,
+   "sample": [
+    "[project]",
+    "name = \"uibc-core\"",
+    "version = \"0.5.8\"",
+    "description = \"UIBC Core reference implementation - agent lifecycle evidence packaging and verification with three-valued verdicts and public Ed25519 seals.\"",
+    "readme = \"README.md\"",
+    "requires-python = \">=3.10\"",
+    "license = \"Apache-2.0\"",
+    "license-files = [\"LICENSE\"]"
+   ]
+  }
+ },
+ "UIBC/uibc-bench": {
+  "requirements": null,
+  "package_json": null,
+  "lockfiles": [],
+  "workflows": [
+   "bench.yml"
+  ]
+ },
+ "LGD-Eval/LGD-Eval": {
+  "requirements": null,
+  "package_json": {
+   "deps": 0,
+   "dev": 0,
+   "name": "lgd-eval",
+   "version": "1.0.1"
+  },
+  "lockfiles": [],
+  "workflows": [
+   "actions.lock",
+   "ai-index-gate.yml",
+   "auto-eval.yml",
+   "codeql.yml",
+   "issue-triage.yml",
+   "lgd-ci.yml",
+   "pr-review.yml",
+   "sbom.yml",
+   "scanner-gate.yml",
+   "sign-release.yml",
+   "welcome-bot.yml"
+  ]
+ },
+ "LGD-Eval/lgd-gate": {
+  "requirements": null,
+  "package_json": null,
+  "lockfiles": [],
+  "workflows": [
+   "actions.lock",
+   "auto-eval.yml",
+   "ci.yml",
+   "codeql.yml",
+   "lgd-ci.yml",
+   "sbom.yml",
+   "sign-release.yml"
+  ],
+  "requirements.txt": {
+   "entries": 1,
+   "sample": [
+    "pytest>=7"
+   ]
+  }
+ },
+ "SynomosAI/open-review-bench": {
+  "requirements": null,
+  "package_json": null,
+  "lockfiles": [],
+  "workflows": [
+   "claim-check.yml",
+   "integrated-run.yml",
+   "receipt-check.yml",
+   "record-issue.yml",
+   "selftest.yml",
+   "triage.yml"
+  ],
+  "requirements.txt": {
+   "entries": 2,
+   "sample": [
+    "cryptography==51.0.1",
+    "asn1crypto==1.5.1"
+   ]
+  }
+ }
+}
