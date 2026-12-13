@@ -183,6 +183,21 @@
    "sha256": "4885852b81191f858d125820ad83bee8ab34e5584ee7f69abf52c4cd3f76465e"
   },
   {
+   "file": "sg17/FG-TIDA-DATATRACKER-CARD.md",
+   "bytes": 1644,
+   "sha256": "f39608ede51e6759ace844bc7fe1d6aafbe2164a9ac7eb3862d4b0e1a66d6a63"
+  },
+  {
+   "file": "sg17/FG-TIDA-WG2-backup-contribution-v0.1.docx",
+   "bytes": 38831,
+   "sha256": "c9dd4cc0c4f46acb92ed6a25948d91e43adac983095c512fb3a8f324aef82465"
+  },
+  {
+   "file": "sg17/FG-TIDA-WG2-backup-contribution-v0.1.md",
+   "bytes": 3389,
+   "sha256": "98b638f876c106e74464067daa414b19612354aa83aa62ce1de41375bc3f1040"
+  },
+  {
    "file": "sg17/MUSE-HANDOFF.md",
    "bytes": 4177,
    "sha256": "f8ff688100528bf3487534634ad2eb1d722290e8ce023a98032953f625d1d877"
@@ -208,5 +223,5 @@
    "sha256": "b02a74bc9e6fe2b26f077eaf98e999193b58b55e109932b6574d22b52d97177b"
   }
  ],
- "note": "claims discipline: E3=0, no adoption claimed; SG17 package is a submission candidate, not submitted"
+ "note": "claims discipline: E3=0; SG17 package is a submission candidate, not submitted; FG-TIDA draft is a backup channel"
 }
