@@ -18,6 +18,11 @@
    "sha256": "9dea400bc690e54cf6f7bd1dc71ddfa305fb616f620011331e1b1d4fe03a1473"
   },
   {
+   "file": "PLUGIN-AUDIT.md",
+   "bytes": 7616,
+   "sha256": "42845005e236c65fb1f4bb66f05a1d0eac01b89c2f056eb86367937d0271ec5a"
+  },
+  {
    "file": "README.md",
    "bytes": 1618,
    "sha256": "c5c82634bed5bdd879a9853504ce334118b642b17b2aa219e175f0fa37cdbd5a"
