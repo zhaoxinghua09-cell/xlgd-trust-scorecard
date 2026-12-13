@@ -1,0 +1,13 @@
+{
+ "id": "alg-01-es256",
+ "rule": "allowed_alg",
+ "allowed": [
+  "ES256",
+  "EdDSA"
+ ],
+ "data": {
+  "alg": "ES256"
+ },
+ "expect": "PASS",
+ "note": "allowed"
+}

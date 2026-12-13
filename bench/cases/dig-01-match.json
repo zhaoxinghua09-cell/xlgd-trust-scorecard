@@ -1,0 +1,14 @@
+{
+ "id": "dig-01-match",
+ "rule": "digest_match",
+ "data": {
+  "payload": {
+   "agent": "did:example:abc",
+   "action": "transfer",
+   "amount": 12
+  },
+  "claimed_digest": "6ee6dcc22e287d89f44ab192854d84a1f1d151169ae8774e3e610d79919af51f"
+ },
+ "expect": "PASS",
+ "note": "canonical digest"
+}

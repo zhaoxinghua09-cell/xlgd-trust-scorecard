@@ -1,0 +1,9 @@
+{
+ "id": "sts-01-valid",
+ "rule": "status_list",
+ "data": {
+  "index": 2,
+  "bits": "11011"
+ },
+ "expect": "PASS"
+}

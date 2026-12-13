@@ -1,0 +1,15 @@
+{
+ "id": "req-02-missing",
+ "rule": "required_fields",
+ "fields": [
+  "agent_id",
+  "action",
+  "issued_at"
+ ],
+ "data": {
+  "agent_id": "did:example:abc",
+  "action": "transfer"
+ },
+ "expect": "FAIL",
+ "note": "missing issued_at must fail"
+}

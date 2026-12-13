@@ -1,0 +1,8 @@
+{
+ "id": "meta-01-draft",
+ "rule": "metadata_only",
+ "data": {
+  "note": "draft"
+ },
+ "expect": "NOT_EVALUABLE"
+}

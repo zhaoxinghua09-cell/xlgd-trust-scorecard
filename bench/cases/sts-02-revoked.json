@@ -1,0 +1,9 @@
+{
+ "id": "sts-02-revoked",
+ "rule": "status_list",
+ "data": {
+  "index": 1,
+  "bits": "01000"
+ },
+ "expect": "FAIL"
+}

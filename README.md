@@ -10,6 +10,9 @@
 | `COMPETITOR-UPDATE.md` | 2026-12 竞品与最佳实践更新（六项新变化 + 五层基线 + 差距表） |
 | `AACP-TRACE-MAPPING.md` | T4：与 AACP / TRACE 的术语映射 |
 | `SURPASS-PLAN.md` | T1–T6：可测的超越目标与 30 天节奏 |
+| `bench/` | T3 v0.0：10 条 seed case + code oracle runner（含空输入负控） |
+| `CONFORMANCE-PROGRAM.md` | T5：一致性计划 v0.1（自证+复核，**不叫认证**） |
+| `outreach/` | T1 邀请草稿（**NOT SENT**，发送前须过 corr gate + P10） |
 
 ## 数字从哪来
 

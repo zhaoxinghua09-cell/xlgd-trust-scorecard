@@ -13,9 +13,14 @@
    "sha256": "d6056d45ecf43a07b186379f850844443c083bdd06a72b58df4ab7ab9f590b61"
   },
   {
+   "file": "CONFORMANCE-PROGRAM.md",
+   "bytes": 1253,
+   "sha256": "9dea400bc690e54cf6f7bd1dc71ddfa305fb616f620011331e1b1d4fe03a1473"
+  },
+  {
    "file": "README.md",
-   "bytes": 1350,
-   "sha256": "127d16fe71498adfc45f46c57cc9a0e41d74ca5d02a8edf9683704eef5bebd80"
+   "bytes": 1618,
+   "sha256": "c5c82634bed5bdd879a9853504ce334118b642b17b2aa219e175f0fa37cdbd5a"
   },
   {
    "file": "SURPASS-PLAN.md",
@@ -31,6 +36,71 @@
    "file": "scorecard.md",
    "bytes": 1094,
    "sha256": "0c65be6bca165ffdbfbaeed345693056cda4f0f308cc3c085e7252b6b1def317"
+  },
+  {
+   "file": "bench/README.md",
+   "bytes": 941,
+   "sha256": "0cef986f16d691757e40d97946e5a784a8e75ef5a80419df4083acf8d0d040c8"
+  },
+  {
+   "file": "bench/runner.py",
+   "bytes": 2483,
+   "sha256": "94f3d5d70576417c057630f630c4167be42bacc5d3bcf683b8d5a844220696d7"
+  },
+  {
+   "file": "bench/cases/alg-01-es256.json",
+   "bytes": 160,
+   "sha256": "ba95af13568a38fe11fcc8d5539744536da50cf06849e151127ead0f461f9ffe"
+  },
+  {
+   "file": "bench/cases/alg-02-none.json",
+   "bytes": 169,
+   "sha256": "828ee67ea5f73075cadd8e441d69dc790db4de8326e7ebea45c3323ec75ea977"
+  },
+  {
+   "file": "bench/cases/dig-01-match.json",
+   "bytes": 293,
+   "sha256": "52e84fef000ea2313e100d7cb39ab3894abf25597b8b69ac835393a8ffda02f3"
+  },
+  {
+   "file": "bench/cases/dig-02-mismatch.json",
+   "bytes": 295,
+   "sha256": "36dc6a2a0cc6fa092f24ebb7e13ad6ec096455ea9f7908def5b77558f417e904"
+  },
+  {
+   "file": "bench/cases/meta-01-draft.json",
+   "bytes": 114,
+   "sha256": "84b99c904e45fcf82095e81e02a49f6a1a6373c78f054a5b6b8c158988f13695"
+  },
+  {
+   "file": "bench/cases/req-01-complete.json",
+   "bytes": 272,
+   "sha256": "5452d6fcfe782fcf32233d35a4dc6be8aac2d116b062592525205708bcc830bf"
+  },
+  {
+   "file": "bench/cases/req-02-missing.json",
+   "bytes": 243,
+   "sha256": "85aeb8b1a7c46b7d945b7dcdc1f7addead7eed3a60eb055693fc643e8dcca338"
+  },
+  {
+   "file": "bench/cases/sts-01-valid.json",
+   "bytes": 116,
+   "sha256": "24e030231373b05b5e71e3b560577f86d574458d5e085ad0a3de838bcea9e6cf"
+  },
+  {
+   "file": "bench/cases/sts-02-revoked.json",
+   "bytes": 118,
+   "sha256": "b7de0e7844df340726d62b6302eee3b76e2988958c94c1b0a308729cb829e311"
+  },
+  {
+   "file": "bench/cases/sts-03-no-list.json",
+   "bytes": 122,
+   "sha256": "9c3d8571a77e571ed6e1516a06839076933a8e399292820a4772c1b4d091a7b3"
+  },
+  {
+   "file": "outreach/INVITE-01-REPRO.md",
+   "bytes": 863,
+   "sha256": "4f348080263205f5f4d0be08395ceb845c80c4ddc00069afd3b254099cff3e42"
   }
  ],
  "note": "claims discipline: E3=0, no adoption claimed; regenerate after changes"

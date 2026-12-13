@@ -1,0 +1,16 @@
+{
+ "id": "req-01-complete",
+ "rule": "required_fields",
+ "fields": [
+  "agent_id",
+  "action",
+  "issued_at"
+ ],
+ "data": {
+  "agent_id": "did:example:abc",
+  "action": "transfer",
+  "issued_at": "2026-12-13T00:00:00Z"
+ },
+ "expect": "PASS",
+ "note": "positive control"
+}

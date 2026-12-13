@@ -1,0 +1,13 @@
+{
+ "id": "alg-02-none",
+ "rule": "allowed_alg",
+ "allowed": [
+  "ES256",
+  "EdDSA"
+ ],
+ "data": {
+  "alg": "none"
+ },
+ "expect": "FAIL",
+ "note": "alg=none must fail"
+}

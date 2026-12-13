@@ -1,0 +1,14 @@
+{
+ "id": "dig-02-mismatch",
+ "rule": "digest_match",
+ "data": {
+  "payload": {
+   "agent": "did:example:abc",
+   "action": "transfer",
+   "amount": 12
+  },
+  "claimed_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "expect": "FAIL",
+ "note": "tampered digest"
+}
