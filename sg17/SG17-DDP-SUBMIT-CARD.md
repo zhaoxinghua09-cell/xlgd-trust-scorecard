@@ -13,7 +13,7 @@
 | Source | `Xinghua Zhao (independent expert)` |
 | Contact | `ORCID 0009-0001-0512-1237` |
 | Title | `Verifier-side evidence for agentic AI trust decisions: a conformance kit and control-plane primitives` |
-| File | `SG17-contribution-FINAL-v1.0.docx`（SHA-256 `42e56c040d2efe9c3f9df2f9135cf42c25a90c13d725ec1e3d576956986c2ffe`） |
+| File | `SG17-contribution-FINAL-v1.0.docx`（SHA-256 `521048418f41d1e52b394324e73301d1b0d7fbc6ea751eaa5ab47244e5332de6`） |
 
 ## Abstract（English，约 190 词，直接粘贴）
 

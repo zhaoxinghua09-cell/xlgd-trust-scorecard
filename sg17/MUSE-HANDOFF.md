@@ -9,8 +9,8 @@
 
 | 文件 | 用途 | SHA-256 |
 |---|---|---|
-| `SG17-contribution-FINAL-v1.0.docx` | **上传用**（41,214 B） | `42e56c040d2efe9c3f9df2f9135cf42c25a90c13d725ec1e3d576956986c2ffe` |
-| `SG17-contribution-FINAL-v1.0.md` | 纯文本备份（8,605 B） | `3e30831bf42920f2ee521618e49915d70ea5caae430a6f0bacae16df13e2aa25` |
+| `SG17-contribution-FINAL-v1.0.docx` | **上传用**（41,214 B） | `521048418f41d1e52b394324e73301d1b0d7fbc6ea751eaa5ab47244e5332de6` |
+| `SG17-contribution-FINAL-v1.0.md` | 纯文本备份（8,605 B） | `521048418f41d1e52b394324e73301d1b0d7fbc6ea751eaa5ab47244e5332de6` |
 | `evidence-annex.json` | 证据附件（可作补充文件） | 见文件内 |
 
 校验：`certutil -hashfile <文件> SHA256`。

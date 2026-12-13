@@ -200,22 +200,22 @@
   {
    "file": "sg17/MUSE-HANDOFF.md",
    "bytes": 4177,
-   "sha256": "f8ff688100528bf3487534634ad2eb1d722290e8ce023a98032953f625d1d877"
+   "sha256": "b1a7d1273058b04921157a6d2c434e21f7ca6eef6099529288d4d8c9f15e128d"
   },
   {
    "file": "sg17/SG17-DDP-SUBMIT-CARD.md",
    "bytes": 2535,
-   "sha256": "b006add628637c8b02c797d0b2fe46ee637519b5c42235c5deb68a26e33f04e7"
+   "sha256": "d72a5d74aa44d8afe117200becb7630bd621cb9b5886c6c487006876dfcad3f4"
   },
   {
    "file": "sg17/SG17-contribution-FINAL-v1.0.docx",
-   "bytes": 41214,
-   "sha256": "42e56c040d2efe9c3f9df2f9135cf42c25a90c13d725ec1e3d576956986c2ffe"
+   "bytes": 42135,
+   "sha256": "521048418f41d1e52b394324e73301d1b0d7fbc6ea751eaa5ab47244e5332de6"
   },
   {
    "file": "sg17/SG17-contribution-FINAL-v1.0.md",
-   "bytes": 8605,
-   "sha256": "3e30831bf42920f2ee521618e49915d70ea5caae430a6f0bacae16df13e2aa25"
+   "bytes": 10982,
+   "sha256": "5b23be82da7119dbf4756ccc09e60f14db7e96b2baa9a6a38fd1c28ef4e86afb"
   },
   {
    "file": "sg17/evidence-annex.json",
@@ -223,5 +223,5 @@
    "sha256": "b02a74bc9e6fe2b26f077eaf98e999193b58b55e109932b6574d22b52d97177b"
   }
  ],
- "note": "claims discipline: E3=0; SG17 package is a submission candidate, not submitted; FG-TIDA draft is a backup channel"
+ "note": "claims discipline: E3=0; SG17 package is a submission candidate, not submitted"
 }
