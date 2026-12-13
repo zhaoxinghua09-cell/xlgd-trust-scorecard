@@ -181,7 +181,32 @@
    "file": "rulesets/baseline-protection.json",
    "bytes": 271,
    "sha256": "4885852b81191f858d125820ad83bee8ab34e5584ee7f69abf52c4cd3f76465e"
+  },
+  {
+   "file": "sg17/MUSE-HANDOFF.md",
+   "bytes": 4177,
+   "sha256": "f8ff688100528bf3487534634ad2eb1d722290e8ce023a98032953f625d1d877"
+  },
+  {
+   "file": "sg17/SG17-DDP-SUBMIT-CARD.md",
+   "bytes": 2535,
+   "sha256": "b006add628637c8b02c797d0b2fe46ee637519b5c42235c5deb68a26e33f04e7"
+  },
+  {
+   "file": "sg17/SG17-contribution-FINAL-v1.0.docx",
+   "bytes": 41214,
+   "sha256": "42e56c040d2efe9c3f9df2f9135cf42c25a90c13d725ec1e3d576956986c2ffe"
+  },
+  {
+   "file": "sg17/SG17-contribution-FINAL-v1.0.md",
+   "bytes": 8605,
+   "sha256": "3e30831bf42920f2ee521618e49915d70ea5caae430a6f0bacae16df13e2aa25"
+  },
+  {
+   "file": "sg17/evidence-annex.json",
+   "bytes": 1297,
+   "sha256": "b02a74bc9e6fe2b26f077eaf98e999193b58b55e109932b6574d22b52d97177b"
   }
  ],
- "note": "claims discipline: E3=0, no adoption claimed"
+ "note": "claims discipline: E3=0, no adoption claimed; SG17 package is a submission candidate, not submitted"
 }

@@ -1,0 +1,38 @@
+{
+  "record": "sg17-q16-17-contribution-draft-v0.1",
+  "generated": "2026-12-13T13:2x+08:00",
+  "target": {
+    "group": "ITU-T SG17",
+    "question": "Q16/17 (AI security)",
+    "tasks": [5, 8],
+    "contribution_deadline": "2026-12-21",
+    "meeting": "Geneva 2027-01-18..29"
+  },
+  "claimed_evidence": {
+    "conformance_suite": {
+      "command": "python tools/compat_selfcheck.py",
+      "result": "13 suite(s): 10 pass, 3 pass-with-skips, 0 skipped, 0 failed",
+      "interpreter_required": "python with cbor2 + cryptography",
+      "kit_commit": "e3bb86f7c716"
+    },
+    "third_party_vectors": {"total": 167, "agree": 166, "disagree": 0, "not_covered": 1},
+    "reverse_direction": {
+      "verifier": "PyPI scitt-cose",
+      "families_ok": ["EdDSA/Ed25519", "ES256"],
+      "tampered": "rejected"
+    },
+    "seed_benchmark": {"cases": 10, "result": "10 matched, 0 mismatched", "empty_input": "exit 2 (fail-closed)" }
+  },
+  "not_claimed": [
+    "conformity with any ITU-T Recommendation",
+    "ITU review or adoption",
+    "independent implementation (E3=0)",
+    "third-party certification"
+  ],
+  "sources": [
+    "reports/itu-first-test-20261212.md",
+    "reports/fg-tida-coverage-20261212.md",
+    "reports/ITU-DOSSIER-20261212.md",
+    "reports/interop-result-20261211.json"
+  ]
+}
