@@ -93,6 +93,11 @@
    "sha256": "ff0ac5b6643115776518a97a48ba5d7e29d0d430a339d4d861be3592a1130425"
   },
   {
+   "file": "demo-run.log",
+   "bytes": 82,
+   "sha256": "1687e2671440bcc401ed913679724b7e5d7ad2c2b909107ad5ab6b48c1de1299"
+  },
+  {
    "file": "initiatives.md",
    "bytes": 17316,
    "sha256": "f2f43d49f9d718f3c958e23dea87b596e9de52a2104ce0eb21db218d83c462c6"
@@ -174,8 +179,18 @@
   },
   {
    "file": "exchange/README.md",
-   "bytes": 1294,
-   "sha256": "3eaa5cda20ebc671548e9b011507c8b859c7d24e18942d03132b2160f690f5eb"
+   "bytes": 2023,
+   "sha256": "e7fc37fa33446570451527a60f7c31a2bfb309d34a8cd46ee0aa4bf7a8e8581b"
+  },
+  {
+   "file": "exchange/example-record.json",
+   "bytes": 886,
+   "sha256": "d435f427fae9672f8ed84f8acfec5b376b61968c6d83686bbd831969e7b304d5"
+  },
+  {
+   "file": "exchange/from_run.py",
+   "bytes": 3910,
+   "sha256": "ce56b6abec185d0c348535309a2638d687ead7b0e09e0aaf7031a581c85dd344"
   },
   {
    "file": "exchange/sample.json",

@@ -1,0 +1,42 @@
+{
+ "subject": {
+  "kind": "skill",
+  "id": "seed-bench",
+  "version": null,
+  "commit": null
+ },
+ "identity": null,
+ "identity_absent": true,
+ "artifact_digest": {
+  "alg": "sha256",
+  "value": "94f3d5d70576417c057630f630c4167be42bacc5d3bcf683b8d5a844220696d7"
+ },
+ "test_run": {
+  "run_id": "RUN-20261213T053837Z",
+  "command": "python bench/runner.py --quiet",
+  "env": "nt/3.13.15",
+  "started_at": "2026-12-13T05:38:37Z",
+  "ended_at": "2026-12-13T05:38:37Z",
+  "exit_code": 0,
+  "log_sha256": "1687e2671440bcc401ed913679724b7e5d7ad2c2b909107ad5ab6b48c1de1299"
+ },
+ "rule_version": "bench@0.0",
+ "evidence_level": "E2",
+ "verdict": "PASS",
+ "authorization": {
+  "state": "Unknown",
+  "by": null,
+  "basis": "not requested",
+  "expires_at": null
+ },
+ "provenance": {
+  "producer": "from_run",
+  "tools": [
+   "python"
+  ],
+  "inputs": [
+   "demo-run.log"
+  ],
+  "receipt": null
+ }
+}

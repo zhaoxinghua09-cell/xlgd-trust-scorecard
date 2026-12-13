@@ -29,3 +29,17 @@ python exchange/validate_exchange.py --selftest       # 8 条正负控
 - 只校验**结构**，不验证签名、不校验摘要内容是否匹配真实工件；
 - 不是标准，不构成"互操作已通过"；
 - 接口本身仍是提案（R-006），实现前需评审。
+
+## 从实跑生成记录（适配器 v0.1）
+
+```bash
+python exchange/from_run.py --subject-kind skill --subject-id seed-bench \
+  --command "python bench/runner.py --quiet" --log demo-run.log \
+  --artifact bench/runner.py --exit 0 --verdict PASS --level E2 \
+  --rule "bench@0.0" --out exchange/example-record.json --validate
+# written exchange/example-record.json
+# PASS: xlgd-exchange/v1
+```
+
+已用真实 bench 输出跑通：`exchange/example-record.json`（日志 `demo-run.log`，工件 `bench/runner.py` 的 sha256）。
+注意：`authorization` 默认写 `Unknown`——评测不产生授权；只有显式给 `--granted-by/--granted-basis/--granted-expiry` 才会写 `Granted`，且校验器会强制三者齐全。
