@@ -13,6 +13,7 @@
 | `bench/` | T3 v0.0：10 条 seed case + code oracle runner（含空输入负控） |
 | `CONFORMANCE-PROGRAM.md` | T5：一致性计划 v0.1（自证+复核，**不叫认证**） |
 | `outreach/` | T1 邀请草稿（**NOT SENT**，发送前须过 corr gate + P10） |
+| `PLUGIN-AUDIT.md` | 插件盘点：28→30 bundle、15 个 skill 挂载、UC30 去重、发布候选 |
 
 ## 数字从哪来
 
