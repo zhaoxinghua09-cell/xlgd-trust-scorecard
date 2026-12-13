@@ -73,6 +73,11 @@
    "sha256": "ff0ac5b6643115776518a97a48ba5d7e29d0d430a339d4d861be3592a1130425"
   },
   {
+   "file": "initiatives.md",
+   "bytes": 17316,
+   "sha256": "f2f43d49f9d718f3c958e23dea87b596e9de52a2104ce0eb21db218d83c462c6"
+  },
+  {
    "file": "remediation-facts-20261213.json",
    "bytes": 9138,
    "sha256": "85719d8f42207e30ae90bdeae7b7ad460a3afa68a1767388d612a93d9e3ef68f"
