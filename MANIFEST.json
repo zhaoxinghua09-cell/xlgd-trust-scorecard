@@ -43,6 +43,11 @@
    "sha256": "731d267cc63aeeff6c4f56ba372d9da64c018b0b46de9a49b48b2f545042ecec"
   },
   {
+   "file": "R-014-security.json",
+   "bytes": 2120,
+   "sha256": "70422543940bba9857526edf4de43986d694522f2c4767b6594ac763128fb1ff"
+  },
+  {
    "file": "README.md",
    "bytes": 1723,
    "sha256": "893997016560114a0dc5e57dfe684c72abd77457683fd2b8c5dd58db107fec43"
@@ -56,6 +61,11 @@
    "file": "REMEDIATION-ROUND2-20261213.md",
    "bytes": 3555,
    "sha256": "abf7457dbd6bc3d15ca447dd805ea6a338d582772d3274eb9930312750e9a520"
+  },
+  {
+   "file": "REMEDIATION-ROUND3-20261213.md",
+   "bytes": 2552,
+   "sha256": "6a56950fc47a56b9e7938bac83980458c840d971d591c1b37580621501160e2e"
   },
   {
    "file": "SURPASS-PLAN.md",

@@ -1,0 +1,95 @@
+{
+ "repos": {
+  "UIBC/uibc-core": {
+   "secret_scanning": "disabled",
+   "push_protection": "disabled",
+   "dependabot_alerts_enabled": null,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "archived": false,
+   "vulnerability_alerts": "enabled",
+   "secret_scanning_alerts": {
+    "http": 404,
+    "count": null
+   },
+   "files": [
+    "SECURITY.md",
+    ".github/dependabot.yml"
+   ],
+   "latest_release": "v0.5.8"
+  },
+  "UIBC/uibc-bench": {
+   "secret_scanning": "disabled",
+   "push_protection": "disabled",
+   "dependabot_alerts_enabled": null,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "archived": false,
+   "vulnerability_alerts": "enabled",
+   "secret_scanning_alerts": {
+    "http": 404,
+    "count": null
+   },
+   "files": [
+    "SECURITY.md"
+   ],
+   "latest_release": "http 404"
+  },
+  "LGD-Eval/LGD-Eval": {
+   "secret_scanning": null,
+   "push_protection": null,
+   "dependabot_alerts_enabled": null,
+   "default_branch": "main",
+   "license": "Apache-2.0",
+   "archived": false,
+   "vulnerability_alerts": "disabled",
+   "secret_scanning_alerts": {
+    "http": 404,
+    "count": null
+   },
+   "files": [
+    "SECURITY.md",
+    ".github/SECURITY.md",
+    ".github/dependabot.yml"
+   ],
+   "latest_release": "v0.1.0"
+  },
+  "LGD-Eval/lgd-gate": {
+   "secret_scanning": null,
+   "push_protection": null,
+   "dependabot_alerts_enabled": null,
+   "default_branch": "main",
+   "license": "MIT",
+   "archived": false,
+   "vulnerability_alerts": "disabled",
+   "secret_scanning_alerts": {
+    "http": 404,
+    "count": null
+   },
+   "files": [
+    "SECURITY.md",
+    ".github/dependabot.yml",
+    "requirements.txt"
+   ],
+   "latest_release": "v0.1.0"
+  },
+  "SynomosAI/open-review-bench": {
+   "secret_scanning": "disabled",
+   "push_protection": "disabled",
+   "dependabot_alerts_enabled": null,
+   "default_branch": "main",
+   "license": "MIT",
+   "archived": false,
+   "vulnerability_alerts": "enabled",
+   "secret_scanning_alerts": {
+    "http": 404,
+    "count": null
+   },
+   "files": [
+    "SECURITY.md",
+    "requirements.txt"
+   ],
+   "latest_release": "http 404"
+  }
+ }
+}
