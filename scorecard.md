@@ -6,6 +6,7 @@
 | 维度 | 结果 | 来源 |
 |---|---|---|
 | 一致性套件（13 suites） | 13 suite(s): 10 pass, 3 pass-with-skips, 0 skipped, 0 failed | tools/compat_selfcheck.py（C:\Python313） |
+| T3 seed 基准（10 例） | 10 case(s): 10 matched, 0 mismatched | publish/xlgd-scorecard/bench/runner.py |
 | 发布前门禁 | BLOCKED 19/23 | work/rats-fixtures-v764-20261213/pre-release-report.json @ 2026-12-13T00:23:39.551Z |
 | 九项基本要求 | 7/9 | STATUS.md |
 | 外部证据 | E2=2 / E3=0 / E4=0 | reports/evidence/EXTERNAL-REGISTER.json |
