@@ -1,0 +1,45 @@
+{
+ "UIBC/uibc-core": [
+  {
+   "name": "lgd-standard-gate",
+   "target": "branch",
+   "enforcement": "active"
+  },
+  {
+   "name": "p0-tag-protection",
+   "target": "tag",
+   "enforcement": "active"
+  },
+  {
+   "name": "release-tags-immutable",
+   "target": "tag",
+   "enforcement": "active"
+  }
+ ],
+ "UIBC/uibc-bench": [],
+ "LGD-Eval/LGD-Eval": [
+  {
+   "name": "lgd-standard-gate",
+   "target": "branch",
+   "enforcement": "active"
+  },
+  {
+   "name": "lgd-tag-protection",
+   "target": "tag",
+   "enforcement": "active"
+  }
+ ],
+ "LGD-Eval/lgd-gate": [
+  {
+   "name": "lgd-standard-gate",
+   "target": "branch",
+   "enforcement": "active"
+  },
+  {
+   "name": "lgd-tag-protection",
+   "target": "tag",
+   "enforcement": "active"
+  }
+ ],
+ "SynomosAI/open-review-bench": []
+}

@@ -23,6 +23,26 @@
    "sha256": "e4eccd3bf5b2a4a2bdee13763a312a8aef753e065aa7ff7ae5ee0ccd26ce407f"
   },
   {
+   "file": "R-002-orb-tree.json",
+   "bytes": 2756,
+   "sha256": "4c9169caa7d114fb41f25f71f223441a77654c26f98212a4d67b7451c429ca42"
+  },
+  {
+   "file": "R-003-pr933.json",
+   "bytes": 14085,
+   "sha256": "8709e4022bbac49a66a51bb1a6b575a337c4e3cd27b28a0c1468fbe10d149a9b"
+  },
+  {
+   "file": "R-013-repo-ledger.json",
+   "bytes": 21028,
+   "sha256": "58675ca6a4b5a187963a2efccf3189b44342a185241c447d22db93d22c69116b"
+  },
+  {
+   "file": "R-014-rulesets.json",
+   "bytes": 772,
+   "sha256": "731d267cc63aeeff6c4f56ba372d9da64c018b0b46de9a49b48b2f545042ecec"
+  },
+  {
    "file": "README.md",
    "bytes": 1723,
    "sha256": "893997016560114a0dc5e57dfe684c72abd77457683fd2b8c5dd58db107fec43"
@@ -31,6 +51,11 @@
    "file": "REMEDIATION-20261213.md",
    "bytes": 4275,
    "sha256": "25b845c749d01e297843a4dd6a894b024e9ed2719e7564fa416c64edecd6b6f7"
+  },
+  {
+   "file": "REMEDIATION-ROUND2-20261213.md",
+   "bytes": 3555,
+   "sha256": "abf7457dbd6bc3d15ca447dd805ea6a338d582772d3274eb9930312750e9a520"
   },
   {
    "file": "SURPASS-PLAN.md",

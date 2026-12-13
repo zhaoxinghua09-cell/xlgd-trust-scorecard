@@ -1,0 +1,394 @@
+{
+ "generated": "2026-12-13T12:13:01+08:00",
+ "files": [
+  {
+   "name": "docs/COMPETITOR-GATE-PARITY.md",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -59,7 +59,7 @@",
+    " | `blockchain-lab-um/masca` | 428 | 101 | 335 | 0 | 0 | 0 | 0 | 0 | 0 |",
+    " | `web3id/web3id` | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |",
+    " | `walt-id/waltid-identity` | 5230 | 487 | 3754 | 1 | 0 | 0 | 1 | 1 | 3 |",
+    "-| `UIBC/uibc-core` (this repository) | 2811 | 497 | 2239 | 2 | 2 | 2 | 2 | 2 | 10 |",
+    "+| `UIBC/uibc-core` (this repository) | 2816 | 498 | 2243 | 2 | 2 | 2 | 2 | 2 | 10 |"
+   ]
+  },
+  {
+   "name": "docs/ECOSYSTEM.md",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -57,7 +57,7 @@ Named here so that its absence is visible: none of these is sold by this project",
+    " |---|---|---|",
+    " | `same-standard-regardless-of-relationship` | MET | no verdict module reads an author, affiliation or sponsor field — the verdict path reads the artifact, not the sender |",
+    " | `no-purchase-of-a-pass` | MET | static scan of the verdict modules for payment vocabulary — 4 module(s) scanned, 0 hit(s) |",
+    "-| `certification-not-for-sale` | MET | no certificate is issued by a code path reachable from payment terms — 744 document(s) scanned, 91 mention certificates, none prices one; verdict modules import no payment or network path |",
+    "+| `certification-not-for-sale` | MET | no certificate is issued by a code path reachable from payment terms — 745 document(s) scanned, 91 mention certificates, none prices one; verdict modules import no payment or network path |"
+   ]
+  },
+  {
+   "name": "docs/EVIDENCE-INDEX.md",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -2,7 +2,7 @@",
+    " ",
+    " 每条检查对应到：验证器里的定义、覆盖它的测试、指向它的红队攻击、以及提到它的文档。**重新生成即可复核**，不会随记忆漂移。",
+    " ",
+    "-**测试套件：4566 个用例**（静态计数：`tests/` 下 `def test_*` 的个数，跨平台一致；这是**源码里有几个测试函数**，不等于运行期收集到的用例数——pytest 会把参数化展开成多条（实跑更多），平台跳过又会少一些。别处只引用本页，不再抄写这个数字）。",
+    "+**测试套件：4573 个用例**（静态计数：`tests/` 下 `def test_*` 的个数，跨平台一致；这是**源码里有几个测试函数**，不等于运行期收集到的用例数——pytest 会把参数化展开成多条（实跑更多），平台跳过又会少一些。别处只引用本页，不再抄写这个数字）。"
+   ]
+  },
+  {
+   "name": "docs/OUTSIDER-BOARD.html",
+   "status": "modified",
+   "add": 5,
+   "del": 5,
+   "patch_head": [
+    "@@ -60,12 +60,12 @@ <h2>The same ten dimensions, everyone scored</h3>",
+    " ",
+    " <script id=\"snap\" type=\"application/json\">",
+    " {",
+    "- \"generated_at\": \"2026-12-13T01:52:13Z\",",
+    "- \"tree_sha256\": \"3e381b39fe1cfdebcc5fda0f7f37e5d9cd089fb431f603158600eccc80f4cf0d\","
+   ]
+  },
+  {
+   "name": "docs/OUTSIDER-FILES.txt",
+   "status": "modified",
+   "add": 22,
+   "del": 17,
+   "patch_head": [
+    "@@ -1159,7 +1159,7 @@ fd907bbd934b99c1a63dbe35c3480e8456b7d82cc184e1008c09d2822635c3bd  docs/COMPETITO",
+    " 88ab30f5e61921a17d3955e25a6e13b4f9f5c3cd58685382455303cf967cdf93  docs/COMPETITOR-EVIDENCE-LINES.md",
+    " 483f66014e26a0a9f150951dd89c371ddeaeb9f17917d7a9f5f3823fc1465c0c  docs/COMPETITOR-EVIDENCE.md",
+    " bdfe4337070c681e17ab1fcfd7e3b1011a4dd1e79d50ab87a72ead2c99207ffe  docs/COMPETITOR-FACTS.json",
+    "-e6e1267a8bb6fa8facbc5cbd61f4bceef2fd23e14daabc60da95244959bf0fed  docs/COMPETITOR-GATE-PARITY.md",
+    "+9e7e449ad40b8e4cb2306a5297b8329959a143a02023fb32d11960d499421f51  docs/COMPETITOR-GATE-PARITY.md"
+   ]
+  },
+  {
+   "name": "docs/OUTSIDER-RERUN.md",
+   "status": "modified",
+   "add": 9,
+   "del": 9,
+   "patch_head": [
+    "@@ -1,19 +1,19 @@",
+    " # 外人重跑：换一个目录、换一套环境，还成不成立",
+    " ",
+    "-生成时间 2026-12-13T01:52:13Z，运行环境 Python 3.12.11 / Linux。",
+    "+生成时间 2026-12-13T03:10:15Z，运行环境 Python 3.12.10 / Windows。",
+    " "
+   ]
+  },
+  {
+   "name": "docs/REFS-DIRECT.md",
+   "status": "modified",
+   "add": 43,
+   "del": 43,
+   "patch_head": [
+    "@@ -1,54 +1,54 @@",
+    " # 引用可达性实测（每次 `--run` 重写本页）",
+    " ",
+    "-审计日 2026-12-13，实测于 2026-12-13T09:52:01。**42 条引用：33 条 200；9 条被重定向（仓已改名/迁移），其中 9 条按同一 sha 在新名下复核仍为 200；0 条死；0 条这次没判定（5xx/无应答）。**",
+    "+审计日 2026-12-13，实测于 2026-12-13T11:05:03。**42 条引用：33 条 200；9 条被重定向（仓已改名/迁移），其中 9 条按同一 sha 在新名下复核仍为 200；0 条死；0 条这次没判定（5xx/无应答）。**",
+    " 四个数加起来等于引用总数；哪一个没加起来，说明这一页漏了一行。**没判定不等于可用**：5xx 是对方此刻答不上来，既不能记成 200，也不能记成死。"
+   ]
+  },
+  {
+   "name": "docs/RESEAL.md",
+   "status": "added",
+   "add": 68,
+   "del": 0,
+   "patch_head": [
+    "@@ -0,0 +1,68 @@",
+    "+# Resealing is a sequence",
+    "+",
+    "+Every generated artefact in this repository hashes another one:",
+    "+",
+    "+```"
+   ]
+  },
+  {
+   "name": "docs/TRACKED-FILES.txt",
+   "status": "modified",
+   "add": 5,
+   "del": 0,
+   "patch_head": [
+    "@@ -1360,6 +1360,7 @@ docs/RELEASE-PINS.md",
+    " docs/REPORTED-RECONCILE.md",
+    " docs/REPRODUCE.md",
+    " docs/REPRODUCTION.md",
+    "+docs/RESEAL.md",
+    " docs/RESIDENT-ID-NUMBER.md"
+   ]
+  },
+  {
+   "name": "docs/bundle-tamper.json",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -1,7 +1,7 @@",
+    " {",
+    "   \"schema\": \"uibc-bundle-tamper/1\",",
+    "   \"as_of\": \"2026-12-09\",",
+    "-  \"bundle_digest\": \"feab83f45eac409c78a8d7eb4a40fff35ae6e86e5da181764f6585a2014006dc\",",
+    "+  \"bundle_digest\": \"61854dd2756d57884a98cff9f8f29f41a6f4b10ed1c4de08742251b110232242\","
+   ]
+  },
+  {
+   "name": "docs/competitor-parity.json",
+   "status": "modified",
+   "add": 4,
+   "del": 4,
+   "patch_head": [
+    "@@ -37,10 +37,10 @@",
+    "  },",
+    "  \"ours\": {",
+    "   \"repo\": \"UIBC/uibc-core\",",
+    "-  \"commit\": \"0bedd5b98afb87c251ca7fdc3f65832e0f9c95e6\",",
+    "-  \"code_files\": 2811,"
+   ]
+  },
+  {
+   "name": "docs/outsider-rerun-receipt.json",
+   "status": "modified",
+   "add": 121,
+   "del": 40,
+   "patch_head": [
+    "@@ -1,17 +1,17 @@",
+    " {",
+    "  \"_type\": \"https://in-toto.io/Statement/v1\",",
+    "  \"predicateType\": \"https://github.com/UIBC/uibc-core/attestation/outsider-rerun/v0.1\",",
+    "- \"generated_at\": \"2026-12-13T01:52:13Z\",",
+    "- \"tree_sha256\": \"3e381b39fe1cfdebcc5fda0f7f37e5d9cd089fb431f603158600eccc80f4cf0d\","
+   ]
+  },
+  {
+   "name": "docs/outsider-rerun-receipt.json.ots",
+   "status": "modified",
+   "add": 0,
+   "del": 0,
+   "patch_head": []
+  },
+  {
+   "name": "docs/refs-report.json",
+   "status": "modified",
+   "add": 55,
+   "del": 55,
+   "patch_head": [
+    "@@ -1,14 +1,14 @@",
+    " {",
+    "  \"audited_at\": \"2026-12-13\",",
+    "- \"checked_at\": \"2026-12-13T09:52:01\",",
+    "+ \"checked_at\": \"2026-12-13T11:05:03\",",
+    "  \"entries\": ["
+   ]
+  },
+  {
+   "name": "governance/econ-report.json",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -190,7 +190,7 @@",
+    "   {",
+    "    \"anchor\": \"no certificate is issued by a code path reachable from payment terms\",",
+    "    \"id\": \"certification-not-for-sale\",",
+    "-   \"note\": \"744 document(s) scanned, 91 mention certificates, none prices one; verdict modules import no payment or network path\",",
+    "+   \"note\": \"745 document(s) scanned, 91 mention certificates, none prices one; verdict modules import no payment or network path\","
+   ]
+  },
+  {
+   "name": "governance/event-log.json",
+   "status": "modified",
+   "add": 5,
+   "del": 5,
+   "patch_head": [
+    "@@ -174,13 +174,13 @@",
+    "       \"digest\": \"51a9dda043e65b70a6783dd34964966ebdd23baac760193acf3f16dd49bf8fa4\"",
+    "     },",
+    "     {",
+    "-      \"event_id\": \"f2ca6e9daeb4b6b75b7ea14ec2e5d868\",",
+    "+      \"event_id\": \"a7c052b46a1f4deb23838f731e01a057\","
+   ]
+  },
+  {
+   "name": "governance/export-bundle.json",
+   "status": "modified",
+   "add": 5,
+   "del": 5,
+   "patch_head": [
+    "@@ -1025,7 +1025,7 @@",
+    "       \"entries\": [",
+    "         {",
+    "           \"path\": \"docs/EVIDENCE-INDEX.md\",",
+    "-          \"sha256\": \"ef8039512463ab5e45a7f1223a0d5277f97dd13c5a33364ee44b89bc9ce7d3fd\",",
+    "+          \"sha256\": \"b16155a72beced09f7906e841f2c29e5bc1b7cabfdd4d3c51fe04eefa8f8d157\","
+   ]
+  },
+  {
+   "name": "governance/observability-report.json",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -41,7 +41,7 @@",
+    "       \"component\": \"Evidence Engine\",",
+    "       \"record\": \"docs/refs-report.json\",",
+    "       \"present\": true,",
+    "-      \"sha256\": \"af09f5073e8071e0e5f23be16707ed16b66ecc03660d3c8253f1a0f0cbb00c53\"",
+    "+      \"sha256\": \"e692dfa043b33743921f08021a6b617549b7e56074a78ebf66dc44133da653e1\""
+   ]
+  },
+  {
+   "name": "governance/portability-report.json",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -1,7 +1,7 @@",
+    " {",
+    "   \"schema\": \"uibc-portability-report/1\",",
+    "   \"as_of\": \"2026-12-09\",",
+    "-  \"bundle_digest\": \"1bb9911ac351df53a473e80487af331cd09eae885dbee5a9126e3843309a2b0f\",",
+    "+  \"bundle_digest\": \"61854dd2756d57884a98cff9f8f29f41a6f4b10ed1c4de08742251b110232242\","
+   ]
+  },
+  {
+   "name": "governance/reseal-run.json",
+   "status": "added",
+   "add": 33,
+   "del": 0,
+   "patch_head": [
+    "@@ -0,0 +1,33 @@",
+    "+{",
+    "+  \"artifacts\": {",
+    "+    \"docs/ACCESSIBILITY.md\": \"8a3cd999db2b6d4166c7201d89c6b7c157292dd48c9582a43ad62a15776ef199\",",
+    "+    \"docs/BUNDLE-TAMPER.md\": \"673276b8387969af328722184dcff22bb216c51964902ab55cb37a3643f5b3a4\",",
+    "+    \"docs/ECOSYSTEM.md\": \"02247dbb6b003d4b59cc04f0b8c7f550bf181ba7ea51c4d76ef8cc15f98312cf\","
+   ]
+  },
+  {
+   "name": "governance/transparency-log.json",
+   "status": "modified",
+   "add": 110,
+   "del": 38,
+   "patch_head": [
+    "@@ -17,13 +17,13 @@",
+    "       \"added\": \"2026-12-13\",",
+    "       \"id\": \"competitor-parity\",",
+    "       \"path\": \"docs/competitor-parity.json\",",
+    "-      \"sha256\": \"b4f9a0f1bd8e82c5588ddfab22d8ad5d8752225f96e2cdffa8394998040b7668\"",
+    "+      \"sha256\": \"e33d6f5d2af122e11eb08482e709e719f1cdaa86ea9c978c6c84e40762c5c73a\""
+   ]
+  },
+  {
+   "name": "paper/paper.md",
+   "status": "modified",
+   "add": 1,
+   "del": 1,
+   "patch_head": [
+    "@@ -70,7 +70,7 @@ timestamp parsing; when they are absent the corresponding checks report",
+    " INCONCLUSIVE rather than PASS, so the absence is visible instead of papered",
+    " over. The code is organised in three layers -- registry (identity records),",
+    " evidence (hash/seal construction) and gates (state machine + validators) --",
+    "-implemented across 153 modules. The CLI supports package creation, validation",
+    "+implemented across 154 modules. The CLI supports package creation, validation"
+   ]
+  },
+  {
+   "name": "tests/test_reseal.py",
+   "status": "added",
+   "add": 97,
+   "del": 0,
+   "patch_head": [
+    "@@ -0,0 +1,97 @@",
+    "+\"\"\"A sequence that nobody can run twice is a sequence nobody can check.\"\"\"",
+    "+import json",
+    "+import os",
+    "+import sys",
+    "+"
+   ]
+  },
+  {
+   "name": "tools/check_prepush_obligations.py",
+   "status": "modified",
+   "add": 13,
+   "del": 0,
+   "patch_head": [
+    "@@ -176,6 +176,19 @@ def main(argv=None) -> int:",
+    "     elif args.verbose:",
+    "         print(\"OK   autonomy report: current\")",
+    " ",
+    "+    # The generated artefacts hash each other, so \"reseal\" is a sequence and not a",
+    "+    # set of commands. The receipt records the order that converged and the bytes it"
+   ]
+  },
+  {
+   "name": "tools/reseal.py",
+   "status": "added",
+   "add": 125,
+   "del": 0,
+   "patch_head": [
+    "@@ -0,0 +1,125 @@",
+    "+\"\"\"Reseal every generated artefact in the order the artefacts themselves demand.",
+    "+",
+    "+    python tools/reseal.py --run      # run the sequence, then prove it converges",
+    "+    python tools/reseal.py --check    # does the receipt still describe this tree?",
+    "+"
+   ]
+  },
+  {
+   "name": "tools/transparency_gate.py",
+   "status": "modified",
+   "add": 10,
+   "del": 0,
+   "patch_head": [
+    "@@ -108,6 +108,16 @@ def build(rewrite_reason=None):",
+    "             continue",
+    "         entries.append({\"id\": ident, \"path\": rel, \"sha256\": sha256_file(full), \"added\": today()})",
+    "     leaves = [bytes.fromhex(e[\"sha256\"]) for e in entries]",
+    "+    # A rebuild whose leaves are the ones already on the tree must not write:",
+    "+    # the head is stamped with the clock, so writing anyway would change the"
+   ]
+  },
+  {
+   "name": "uibc_core/reseal.py",
+   "status": "added",
+   "add": 147,
+   "del": 0,
+   "patch_head": [
+    "@@ -0,0 +1,147 @@",
+    "+\"\"\"Resealing is a sequence, and a sequence nobody wrote down is a guess.",
+    "+",
+    "+Every generated artefact in this repository hashes another one: the export",
+    "+bundle covers the gate reports, the event log indexes them, the transparency",
+    "+leaves hash the event log and the bundle, the evidence index lists the log, and"
+   ]
+  }
+ ],
+ "http": 200,
+ "rulesets": [
+  {
+   "name": "lgd-standard-gate",
+   "target": "branch",
+   "enforcement": "active"
+  },
+  {
+   "name": "p0-tag-protection",
+   "target": "tag",
+   "enforcement": "active"
+  },
+  {
+   "name": "release-tags-immutable",
+   "target": "tag",
+   "enforcement": "active"
+  }
+ ]
+}

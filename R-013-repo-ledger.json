@@ -1,0 +1,757 @@
+{
+ "generated": "2026-12-13T12:13:01+08:00",
+ "orgs": {
+  "UIBC": {
+   "http": 200,
+   "count": 6,
+   "repos": [
+    {
+     "name": "uibc-core",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "default_branch": "main",
+     "pushed_at": "2026-12-13T04:02:54Z",
+     "html": "https://github.com/UIBC/uibc-core"
+    },
+    {
+     "name": ".github",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "default_branch": "main",
+     "pushed_at": "2026-12-08T09:12:09Z",
+     "html": "https://github.com/UIBC/.github"
+    },
+    {
+     "name": "spec",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "default_branch": "main",
+     "pushed_at": "2026-12-06T12:22:32Z",
+     "html": "https://github.com/UIBC/spec"
+    },
+    {
+     "name": "vectors",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "default_branch": "main",
+     "pushed_at": "2026-12-08T04:58:45Z",
+     "html": "https://github.com/UIBC/vectors"
+    },
+    {
+     "name": "uibc-bench",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "default_branch": "main",
+     "pushed_at": "2026-12-11T13:02:23Z",
+     "html": "https://github.com/UIBC/uibc-bench"
+    },
+    {
+     "name": "UIBC.github.io",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "default_branch": "main",
+     "pushed_at": "2026-12-08T07:51:15Z",
+     "html": "https://github.com/UIBC/UIBC.github.io"
+    }
+   ]
+  },
+  "LGD-Eval": {
+   "http": 404,
+   "count": 0,
+   "repos": []
+  },
+  "SynomosAI": {
+   "http": 200,
+   "count": 46,
+   "repos": [
+    {
+     "name": "academic-pre-review-committee",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:34Z",
+     "html": "https://github.com/SynomosAI/academic-pre-review-committee"
+    },
+    {
+     "name": "ai-governance-audit-chain",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:48:57Z",
+     "html": "https://github.com/SynomosAI/ai-governance-audit-chain"
+    },
+    {
+     "name": "ai-grader",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:37Z",
+     "html": "https://github.com/SynomosAI/ai-grader"
+    },
+    {
+     "name": "audit-trail-keeper",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:30Z",
+     "html": "https://github.com/SynomosAI/audit-trail-keeper"
+    },
+    {
+     "name": "autoreview",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:01Z",
+     "html": "https://github.com/SynomosAI/autoreview"
+    },
+    {
+     "name": "code-review-standard",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:07Z",
+     "html": "https://github.com/SynomosAI/code-review-standard"
+    },
+    {
+     "name": "continuous-test-review-loop",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:12Z",
+     "html": "https://github.com/SynomosAI/continuous-test-review-loop"
+    },
+    {
+     "name": "human-oversight-gate",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:19Z",
+     "html": "https://github.com/SynomosAI/human-oversight-gate"
+    },
+    {
+     "name": "premise-and-config-audit",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:31Z",
+     "html": "https://github.com/SynomosAI/premise-and-config-audit"
+    },
+    {
+     "name": "publish-quality-gate",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:51:20Z",
+     "html": "https://github.com/SynomosAI/publish-quality-gate"
+    },
+    {
+     "name": "regulatory-review-planner",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:26Z",
+     "html": "https://github.com/SynomosAI/regulatory-review-planner"
+    },
+    {
+     "name": "research-quality-gate",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:24Z",
+     "html": "https://github.com/SynomosAI/research-quality-gate"
+    },
+    {
+     "name": "traceability-audit-team",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:46Z",
+     "html": "https://github.com/SynomosAI/traceability-audit-team"
+    },
+    {
+     "name": "synomosai-theory-stance-en",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:56Z",
+     "html": "https://github.com/SynomosAI/synomosai-theory-stance-en"
+    },
+    {
+     "name": "synomosai-company-vision",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:43Z",
+     "html": "https://github.com/SynomosAI/synomosai-company-vision"
+    },
+    {
+     "name": "synomosai-gov-tooling",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:20Z",
+     "html": "https://github.com/SynomosAI/synomosai-gov-tooling"
+    },
+    {
+     "name": "synomosai-skills",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-22T04:49:22Z",
+     "html": "https://github.com/SynomosAI/synomosai-skills"
+    },
+    {
+     "name": "traceability-audit",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:51:07Z",
+     "html": "https://github.com/SynomosAI/traceability-audit"
+    },
+    {
+     "name": ".github",
+     "archived": false,
+     "private": false,
+     "license": "NOASSERTION",
+     "default_branch": "main",
+     "pushed_at": "2026-12-01T04:52:55Z",
+     "html": "https://github.com/SynomosAI/.github"
+    },
+    {
+     "name": "synomosai-skill-index",
+     "archived": true,
+     "private": false,
+     "license": null,
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:23Z",
+     "html": "https://github.com/SynomosAI/synomosai-skill-index"
+    },
+    {
+     "name": "evid-four-check",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:05Z",
+     "html": "https://github.com/SynomosAI/evid-four-check"
+    },
+    {
+     "name": "uas-ops-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:00Z",
+     "html": "https://github.com/SynomosAI/uas-ops-checker"
+    },
+    {
+     "name": "hgrac-route-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:57Z",
+     "html": "https://github.com/SynomosAI/hgrac-route-checker"
+    },
+    {
+     "name": "aut-level-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:54Z",
+     "html": "https://github.com/SynomosAI/aut-level-checker"
+    },
+    {
+     "name": "cn-data-class-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:50Z",
+     "html": "https://github.com/SynomosAI/cn-data-class-checker"
+    },
+    {
+     "name": "fin-ai-classifier",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:45Z",
+     "html": "https://github.com/SynomosAI/fin-ai-classifier"
+    },
+    {
+     "name": "edu-minor-gate-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:42Z",
+     "html": "https://github.com/SynomosAI/edu-minor-gate-checker"
+    },
+    {
+     "name": "ind-safety-level-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:37Z",
+     "html": "https://github.com/SynomosAI/ind-safety-level-checker"
+    },
+    {
+     "name": "ene-grid-permit-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:48:33Z",
+     "html": "https://github.com/SynomosAI/ene-grid-permit-checker"
+    },
+    {
+     "name": "rob-risk-class-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:25Z",
+     "html": "https://github.com/SynomosAI/rob-risk-class-checker"
+    },
+    {
+     "name": "food-sc-license-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:22Z",
+     "html": "https://github.com/SynomosAI/food-sc-license-checker"
+    },
+    {
+     "name": "aero-airworthiness-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:19Z",
+     "html": "https://github.com/SynomosAI/aero-airworthiness-checker"
+    },
+    {
+     "name": "chem-hazmat-class-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:15Z",
+     "html": "https://github.com/SynomosAI/chem-hazmat-class-checker"
+    },
+    {
+     "name": "hr-hiring-fairness-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:11Z",
+     "html": "https://github.com/SynomosAI/hr-hiring-fairness-checker"
+    },
+    {
+     "name": "meddev-reg-path-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:50:09Z",
+     "html": "https://github.com/SynomosAI/meddev-reg-path-checker"
+    },
+    {
+     "name": "drug-ma-license-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:07Z",
+     "html": "https://github.com/SynomosAI/drug-ma-license-checker"
+    },
+    {
+     "name": "cos-filing-claim-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:00Z",
+     "html": "https://github.com/SynomosAI/cos-filing-claim-checker"
+    },
+    {
+     "name": "bld-permit-scope-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:53Z",
+     "html": "https://github.com/SynomosAI/bld-permit-scope-checker"
+    },
+    {
+     "name": "log-hazmat-transport-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:49Z",
+     "html": "https://github.com/SynomosAI/log-hazmat-transport-checker"
+    },
+    {
+     "name": "cyb-mlps-level-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:46Z",
+     "html": "https://github.com/SynomosAI/cyb-mlps-level-checker"
+    },
+    {
+     "name": "env-discharge-permit-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:42Z",
+     "html": "https://github.com/SynomosAI/env-discharge-permit-checker"
+    },
+    {
+     "name": "ins-lab-accredit-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:40Z",
+     "html": "https://github.com/SynomosAI/ins-lab-accredit-checker"
+    },
+    {
+     "name": "met-mandatory-verify-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:36Z",
+     "html": "https://github.com/SynomosAI/met-mandatory-verify-checker"
+    },
+    {
+     "name": "tel-icp-license-checker",
+     "archived": true,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T16:49:30Z",
+     "html": "https://github.com/SynomosAI/tel-icp-license-checker"
+    },
+    {
+     "name": "ci",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "default_branch": "main",
+     "pushed_at": "2026-11-21T12:54:01Z",
+     "html": "https://github.com/SynomosAI/ci"
+    },
+    {
+     "name": "open-review-bench",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "default_branch": "main",
+     "pushed_at": "2026-12-13T04:06:57Z",
+     "html": "https://github.com/SynomosAI/open-review-bench"
+    }
+   ]
+  },
+  "LGD-Eval(user)": {
+   "http": 200,
+   "count": 29,
+   "repos": [
+    {
+     "name": "aitb-bench",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-11T13:27:07Z",
+     "html": "https://github.com/AITB-Bench/aitb-bench",
+     "default_branch": "main"
+    },
+    {
+     "name": ".github",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-11-26T09:40:18Z",
+     "html": "https://github.com/LGD-Eval/.github",
+     "default_branch": "main"
+    },
+    {
+     "name": "attestation",
+     "archived": false,
+     "private": false,
+     "license": "NOASSERTION",
+     "pushed_at": "2026-12-12T11:56:31Z",
+     "html": "https://github.com/LGD-Eval/attestation",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-agent-skills",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-10-28T03:29:30Z",
+     "html": "https://github.com/LGD-Eval/awesome-agent-skills",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-agent-skills-1",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-11-10T01:28:19Z",
+     "html": "https://github.com/LGD-Eval/awesome-agent-skills-1",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-claude-code",
+     "archived": false,
+     "private": false,
+     "license": "NOASSERTION",
+     "pushed_at": "2026-11-10T01:28:22Z",
+     "html": "https://github.com/LGD-Eval/awesome-claude-code",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-claude-code-toolkit",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-10-28T03:39:57Z",
+     "html": "https://github.com/LGD-Eval/awesome-claude-code-toolkit",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-claude-skills",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-11-10T01:28:25Z",
+     "html": "https://github.com/LGD-Eval/awesome-claude-skills",
+     "default_branch": "master"
+    },
+    {
+     "name": "awesome-claude-skills-1",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-28T03:40:50Z",
+     "html": "https://github.com/LGD-Eval/awesome-claude-skills-1",
+     "default_branch": "main"
+    },
+    {
+     "name": "awesome-llm-skills",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-28T03:40:15Z",
+     "html": "https://github.com/LGD-Eval/awesome-llm-skills",
+     "default_branch": "master"
+    },
+    {
+     "name": "competitor-comparison",
+     "archived": false,
+     "private": false,
+     "license": "NOASSERTION",
+     "pushed_at": "2026-11-22T13:06:19Z",
+     "html": "https://github.com/LGD-Eval/competitor-comparison",
+     "default_branch": "main"
+    },
+    {
+     "name": "dsh-plugin-lgd-trust",
+     "archived": false,
+     "private": false,
+     "license": "NOASSERTION",
+     "pushed_at": "2026-11-22T13:06:22Z",
+     "html": "https://github.com/LGD-Eval/dsh-plugin-lgd-trust",
+     "default_branch": "main"
+    },
+    {
+     "name": "evaluation-evidence",
+     "archived": false,
+     "private": false,
+     "license": "CC-BY-4.0",
+     "pushed_at": "2026-12-12T12:53:29Z",
+     "html": "https://github.com/LGD-Eval/evaluation-evidence",
+     "default_branch": "main"
+    },
+    {
+     "name": "evaluation-protocol",
+     "archived": false,
+     "private": false,
+     "license": "CC-BY-4.0",
+     "pushed_at": "2026-12-10T23:59:03Z",
+     "html": "https://github.com/LGD-Eval/evaluation-protocol",
+     "default_branch": "main"
+    },
+    {
+     "name": "evaluation-reports",
+     "archived": false,
+     "private": false,
+     "license": "CC-BY-4.0",
+     "pushed_at": "2026-12-12T13:02:30Z",
+     "html": "https://github.com/LGD-Eval/evaluation-reports",
+     "default_branch": "main"
+    },
+    {
+     "name": "LGD-Eval",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-12T13:01:53Z",
+     "html": "https://github.com/LGD-Eval/LGD-Eval",
+     "default_branch": "main"
+    },
+    {
+     "name": "lgd-gate",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-12-12T13:07:10Z",
+     "html": "https://github.com/LGD-Eval/lgd-gate",
+     "default_branch": "main"
+    },
+    {
+     "name": "lgd-passport",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-06T14:49:38Z",
+     "html": "https://github.com/LGD-Eval/lgd-passport",
+     "default_branch": "main"
+    },
+    {
+     "name": "medxpert-fhir",
+     "archived": true,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-29T11:51:49Z",
+     "html": "https://github.com/LGD-Eval/medxpert-fhir",
+     "default_branch": "main"
+    },
+    {
+     "name": "pccp-bench",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-11T12:57:09Z",
+     "html": "https://github.com/LGD-Eval/pccp-bench",
+     "default_branch": "main"
+    },
+    {
+     "name": "robot-blackbox-replay-eval",
+     "archived": true,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-18T23:11:59Z",
+     "html": "https://github.com/LGD-Eval/robot-blackbox-replay-eval",
+     "default_branch": "main"
+    },
+    {
+     "name": "robot-identity-registry-eval",
+     "archived": true,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-18T23:11:58Z",
+     "html": "https://github.com/LGD-Eval/robot-identity-registry-eval",
+     "default_branch": "main"
+    },
+    {
+     "name": "robot-ota-regate-eval",
+     "archived": true,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-10-18T23:12:01Z",
+     "html": "https://github.com/LGD-Eval/robot-ota-regate-eval",
+     "default_branch": "main"
+    },
+    {
+     "name": "silent-failure-catalog",
+     "archived": true,
+     "private": false,
+     "license": "NOASSERTION",
+     "pushed_at": "2026-11-25T23:43:57Z",
+     "html": "https://github.com/LGD-Eval/silent-failure-catalog",
+     "default_branch": "main"
+    },
+    {
+     "name": "skill-audit",
+     "archived": false,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-10T23:58:27Z",
+     "html": "https://github.com/LGD-Eval/skill-audit",
+     "default_branch": "main"
+    },
+    {
+     "name": "skill-scout",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-11-22T13:15:52Z",
+     "html": "https://github.com/LGD-Eval/skill-scout",
+     "default_branch": "main"
+    },
+    {
+     "name": "uibc-core",
+     "archived": true,
+     "private": false,
+     "license": "Apache-2.0",
+     "pushed_at": "2026-11-09T16:08:48Z",
+     "html": "https://github.com/LGD-Eval/uibc-core",
+     "default_branch": "main"
+    },
+    {
+     "name": "wg2-ibea-charter",
+     "archived": false,
+     "private": false,
+     "license": null,
+     "pushed_at": "2026-11-10T01:28:29Z",
+     "html": "https://github.com/LGD-Eval/wg2-ibea-charter",
+     "default_branch": "main"
+    },
+    {
+     "name": "skillgate",
+     "archived": false,
+     "private": false,
+     "license": "MIT",
+     "pushed_at": "2026-12-12T09:47:25Z",
+     "html": "https://github.com/zhaoxinghua09-cell/skillgate",
+     "default_branch": "main"
+    }
+   ]
+  }
+ }
+}
