@@ -33,6 +33,11 @@
    "sha256": "8709e4022bbac49a66a51bb1a6b575a337c4e3cd27b28a0c1468fbe10d149a9b"
   },
   {
+   "file": "R-004-d1-triage.json",
+   "bytes": 494,
+   "sha256": "f718ecf3db73372fd310c5904d533b25d5626e8003696f823a9f30f8c85693be"
+  },
+  {
    "file": "R-013-repo-ledger.json",
    "bytes": 21028,
    "sha256": "58675ca6a4b5a187963a2efccf3189b44342a185241c447d22db93d22c69116b"
@@ -76,6 +81,11 @@
    "file": "REMEDIATION-ROUND4-20261213.md",
    "bytes": 3162,
    "sha256": "2e326e29626779af2ca4c1da77991e852664c2bf7cbee568a9c943df76212543"
+  },
+  {
+   "file": "REMEDIATION-ROUND5-20261213.md",
+   "bytes": 2701,
+   "sha256": "b272af69a9cf32310e67216b6aba9a98f6bc4b8d73ad426f314bdb256416b045"
   },
   {
    "file": "SURPASS-PLAN.md",
@@ -166,6 +176,11 @@
    "file": "outreach/INVITE-01-REPRO.md",
    "bytes": 863,
    "sha256": "4f348080263205f5f4d0be08395ceb845c80c4ddc00069afd3b254099cff3e42"
+  },
+  {
+   "file": "rulesets/baseline-protection.json",
+   "bytes": 271,
+   "sha256": "4885852b81191f858d125820ad83bee8ab34e5584ee7f69abf52c4cd3f76465e"
   }
  ],
  "note": "claims discipline: E3=0, no adoption claimed"
