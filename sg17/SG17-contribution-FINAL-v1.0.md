@@ -150,4 +150,4 @@ No new wire format, no new cryptographic primitive.
 
 ---
 
-© 2026 Xinghua Zhao. Individual contribution. No redistribution licence is granted; citation with attribution is permitted. The referenced kit carries no licence yet and is offered for informational use only.
+© 2026 Xinghua Zhao (ORCID 0009-0001-0512-1237). All rights reserved. This contribution is a public record for ITU standards work and may be quoted or reproduced for that purpose with attribution. No other redistribution licence is granted.

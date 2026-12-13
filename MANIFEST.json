@@ -200,22 +200,22 @@
   {
    "file": "sg17/MUSE-HANDOFF.md",
    "bytes": 4177,
-   "sha256": "b1a7d1273058b04921157a6d2c434e21f7ca6eef6099529288d4d8c9f15e128d"
+   "sha256": "dd67253bb3af4699ebf15d21558162e07d7a1cee8e422fa5fbd89353d72a203c"
   },
   {
    "file": "sg17/SG17-DDP-SUBMIT-CARD.md",
    "bytes": 2535,
-   "sha256": "d72a5d74aa44d8afe117200becb7630bd621cb9b5886c6c487006876dfcad3f4"
+   "sha256": "5cb7790709991ddb9eae4c808c79ca076697e52375e85ce56df0e34bcb550ddb"
   },
   {
    "file": "sg17/SG17-contribution-FINAL-v1.0.docx",
-   "bytes": 42135,
-   "sha256": "521048418f41d1e52b394324e73301d1b0d7fbc6ea751eaa5ab47244e5332de6"
+   "bytes": 42181,
+   "sha256": "70d886650528e178974ab5772aa21279769b9123d65bb61ab38c16983e63fc57"
   },
   {
    "file": "sg17/SG17-contribution-FINAL-v1.0.md",
-   "bytes": 10982,
-   "sha256": "5b23be82da7119dbf4756ccc09e60f14db7e96b2baa9a6a38fd1c28ef4e86afb"
+   "bytes": 11013,
+   "sha256": "a5a2d20f1632e04a52e6f35394245b6b488a07f2e432f5d146239dad4a9f1673"
   },
   {
    "file": "sg17/evidence-annex.json",
