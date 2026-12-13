@@ -88,3 +88,23 @@
 | `lgd-trust` 版本 | **未动** | v0.1.0 仍在跑；v0.2.1（`lgd-trust-publish`）保持未加载，待评估 client 端升级风险 |
 
 净效果：**一次挂载 15 个 skill**（6+1+8），且没有新增插件代码。
+
+## 九、发布通道实测：**卡在凭据，不在代码**
+
+| 检查 | 结果 |
+|---|---|
+| `npm` 在 PATH | 无（本机只带 node + pnpm.mjs） |
+| `pnpm whoami` | `ERR_PNPM_WHOAMI_UNAUTHORIZED`（未登录） |
+| `~/.npmrc` | 不存在 |
+
+按 AGENTS §6，npm token 属凭据，必须由 credential-vault-steward 注入，本席不索要、不落盘。**因此"发布"这一步今天做不了，不是遗漏。**
+
+已完成的前置：`pnpm pack` 出了三个可发布 tarball，放在 `publish/candidates/`：
+
+| 包 | 大小 | 发布前仍需 |
+|---|---|---|
+| `dsh-uc30-mcp-0.2.0.tgz` | 2.1 KB | ① 换掉 `C:/Python313` 与 `D:/Workbuddy/tools`；② 解决 `python -m uc30` 的随包交付；③ scope 不能是 `@local` |
+| `local-xlgd-skill-mounter-1.0.0.tgz` | 2.5 KB | 改 scope + 补 LICENSE/CHANGELOG |
+| `local-landing-health-1.0.0.tgz` | 11 KB | 改 scope + 补 LICENSE/CHANGELOG |
+
+`@local` 是私有 scope，发布前必须改成真实 scope（如 `@zhaoxinghua09/...`）——这一步会改包名，需要同步改 bundles，不能顺手做。
